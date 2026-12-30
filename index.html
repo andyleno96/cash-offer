@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get a Cash Offer for Your House | Andres Gonzalez</title>
+<style>
+  body { font-family: -apple-system, Arial, sans-serif; background: #f7f5f0; color: #222; margin: 0; padding: 24px; }
+  .card { max-width: 520px; margin: 40px auto; background: #fff; border-radius: 12px; padding: 32px; box-shadow: 0 2px 12px rgba(0,0,0,.08); }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  p.sub { color: #555; margin: 0 0 24px; line-height: 1.5; }
+  label { display: block; font-weight: 600; margin: 16px 0 6px; font-size: 14px; }
+  input[type="text"], input[type="tel"] { width: 100%; box-sizing: border-box; padding: 12px; border: 1px solid #ccc; border-radius: 8px; font-size: 16px; }
+  .consent { display: flex; gap: 10px; margin-top: 20px; align-items: flex-start; }
+  .consent input { margin-top: 3px; width: 18px; height: 18px; flex: none; }
+  .consent span { font-size: 13px; line-height: 1.5; color: #333; font-weight: 400; }
+  button { width: 100%; margin-top: 24px; padding: 14px; background: #1f6f43; color: #fff; border: 0; border-radius: 8px; font-size: 16px; font-weight: 700; cursor: pointer; }
+  .privacy { font-size: 12px; color: #666; line-height: 1.5; margin-top: 20px; }
+  .who { font-size: 13px; color: #555; margin-top: 24px; border-top: 1px solid #eee; padding-top: 16px; line-height: 1.5; }
+  footer { font-size: 12px; color: #666; margin-top: 20px; border-top: 1px solid #eee; padding-top: 16px; line-height: 1.5; }
+  footer a { color: #1f6f43; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>Get a cash offer for your house</h1>
+    <p class="sub">Thinking about selling? I buy houses as-is in the El Paso area, no repairs, no fees, and I can close on your timeline. Fill this out and I will put numbers together for you.</p>
+    <form id="offer-form">
+      <label for="name">Your name</label>
+      <input type="text" id="name" name="name" required>
+      <label for="address">Property address</label>
+      <input type="text" id="address" name="address" required>
+      <label for="phone">Mobile phone number</label>
+      <input type="tel" id="phone" name="phone" required>
+      <div class="consent">
+        <input type="checkbox" id="sms-consent" name="sms-consent">
+        <span>I agree to receive marketing text messages from Andres Gonzalez at the mobile number provided about a cash offer for my property. Message frequency varies. Message and data rates may apply. Reply STOP to opt out, HELP for help. Consent is not a condition of any purchase.</span>
+      </div>
+      <button type="submit">Get my cash offer</button>
+    </form>
+    <p class="privacy">Your mobile number and SMS opt-in information will not be sold or shared with third parties for marketing or promotional purposes.</p>
+    <p class="who">Andres Gonzalez, El Paso, TX. Questions? Email lenoandy@gmail.com.</p>
+    <footer>
+      <a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Service</a>
+    </footer>
+  </div>
+  <script>
+    document.getElementById('offer-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      alert('Thanks! I got your info and will reach out soon. - Andres Gonzalez');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
